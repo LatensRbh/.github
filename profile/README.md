@@ -43,8 +43,8 @@ On-chain `$LTNS` balances on Robinhood Chain (`4663`) are verified live without 
 
 ## Open-Source Packages
 
-- **[`latens-sdk`](https://github.com/LatensRbh/latens-sdk)**: Zero-dependency TypeScript SDK (`@latens/sdk` `v0.2.0`), GPU hardware taxonomy normalizer, deterministic TCO rental calculator, `$LTNS` holder tier and fee engine, and typed client for the LATENS Agent API v1 with `X-Latens-Wallet` throughput scaling.
-- **[`latens-mcp`](https://github.com/LatensRbh/latens-mcp)**: Read-only Model Context Protocol (`MCP`) stdio server (`@latens/mcp-server` `v0.2.0`) enabling autonomous agents (Cursor, Claude Desktop, OpenAI Agents) to query normalized GPU inventory, compute deterministic cost breakdowns, and inspect live on-chain `$LTNS` wallet standing.
+- **[`latens-sdk`](https://github.com/LatensRbh/latens-sdk)**: Zero-dependency TypeScript SDK, GPU hardware taxonomy normalizer, deterministic TCO rental calculator, `$LTNS` holder tier and fee engine, and typed client for the LATENS Agent API v1 with `X-Latens-Wallet` throughput scaling.
+- **[`latens-mcp`](https://github.com/LatensRbh/latens-mcp)**: Read-only Model Context Protocol (`MCP`) stdio server enabling autonomous agents (Cursor, Claude Desktop, OpenAI Agents) to query normalized GPU inventory, compute deterministic cost breakdowns, and inspect live on-chain `$LTNS` wallet standing.
 
 ## Security & Execution Boundaries
 
