@@ -2,6 +2,8 @@
 
 **Power without exposure.**
 
+CA: 0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9
+
 Private Compute Infrastructure for humans and autonomous intelligence, aligned with **Robinhood Chain** (`Chain ID 4663`).
 
 - **Live Terminal:** [https://latens.trade](https://latens.trade)
