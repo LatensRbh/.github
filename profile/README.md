@@ -5,6 +5,8 @@
 Private Compute Infrastructure for humans and autonomous intelligence, deployed on **Robinhood Chain** (`Chain ID 4663`).
 
 - **Live Terminal:** [https://latens.trade](https://latens.trade)
+- **Sealed-Bid Supplier Portal:** [https://latens.trade/suppliers](https://latens.trade/suppliers)
+- **Protocol Roadmap:** [https://latens.trade/roadmap](https://latens.trade/roadmap)
 - **On-Chain Utility & Tier Inspector:** [https://latens.trade/utility](https://latens.trade/utility)
 - **Developer Documentation:** [https://latens.trade/docs](https://latens.trade/docs)
 - **OpenAPI 3.1 Specification:** [https://latens.trade/api/v1/openapi.json](https://latens.trade/api/v1/openapi.json)
@@ -43,11 +45,12 @@ On-chain `$LTNS` balances on Robinhood Chain (`4663`) are verified live without 
 
 ## Open-Source Packages
 
-- **[`latens-sdk`](https://github.com/LatensRbh/latens-sdk)**: Zero-dependency TypeScript SDK, GPU hardware taxonomy normalizer, deterministic TCO rental calculator, `$LTNS` holder tier and fee engine, and typed client for the LATENS Agent API v1 with `X-Latens-Wallet` throughput scaling.
-- **[`latens-mcp`](https://github.com/LatensRbh/latens-mcp)**: Read-only Model Context Protocol (`MCP`) stdio server enabling autonomous agents (Cursor, Claude Desktop, OpenAI Agents) to query normalized GPU inventory, compute deterministic cost breakdowns, and inspect live on-chain `$LTNS` wallet standing.
+- **[`latens-contracts`](https://github.com/LatensRbh/latens-contracts)**: Programmable GPU compute escrow and milestone settlement (`LatensComputeEscrow`) on Robinhood Chain (`4663`) supporting `$LTNS`, `USDG`, and native `ETH` with permissionless 30-minute provisioning timeout refunds.
+- **[`latens-sdk`](https://github.com/LatensRbh/latens-sdk)**: Zero-dependency TypeScript SDK, GPU hardware taxonomy normalizer, deterministic TCO rental calculator, `$LTNS` holder tier engine, and `HTTP 402 (x402)` autonomous GPU execution client.
+- **[`latens-mcp`](https://github.com/LatensRbh/latens-mcp)**: Model Context Protocol (`MCP`) stdio server enabling autonomous agents (Cursor, Claude Desktop, OpenAI Agents) to query normalized GPU inventory, compute deterministic cost breakdowns, inspect `$LTNS` standing, and negotiate `x402` GPU execution quotes.
 
 ## Security & Execution Boundaries
 
-1. **Dual Execution Separation**: Direct self-serve provider deep links for transparent spot capacity, paired with an encrypted Private Compute Desk (`AES-256-GCM`) for multi-node cluster RFQs where maximum budget ceilings remain hidden from counterparties.
-2. **Read-Only Agent Isolation**: Autonomous agent endpoints (`/api/v1/agent/*`) are strictly read-only, stateless, and structurally isolated from user sessions and private procurement records.
+1. **Zero-Leakage Counterparty Privacy**: Client-side WebCrypto `AES-256-GCM` budget sealing on `/desk` paired with a Sealed-Bid Supplier Portal (`/suppliers`) that exposes `0 bytes` of buyer budget ceilings.
+2. **Payment-Gated Autonomous Execution (`x402`)**: Discovery endpoints remain stateless and read-only while `POST /api/v1/agent/execute` enforces hard `maxSpendUsd` ceilings and verified on-chain Robinhood Chain (`4663`) settlement receipts before provisioning SSH nodes.
 3. **Cryptographic Wallet Identity**: EIP-4361 Sign-In with Ethereum (`SIWE`) and live ERC-20 `balanceOf` verification on Robinhood Chain (`4663`).
