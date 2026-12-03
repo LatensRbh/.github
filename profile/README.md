@@ -11,7 +11,7 @@ Private Compute Infrastructure for humans and autonomous intelligence, deployed 
 - **Developer Documentation:** [https://latens.trade/docs](https://latens.trade/docs)
 - **OpenAPI 3.1 Specification:** [https://latens.trade/api/v1/openapi.json](https://latens.trade/api/v1/openapi.json)
 - **$LTNS Contract (Robinhood Chain 4663):** [`0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9`](https://robinhoodchain.blockscout.com/token/0x6c29b040f7d139c93d22f8d6e29b1528e3ca4bf9)
-- **Compute Escrow Contract (Robinhood Chain 4663):** [`0x181227e1b5ef3ACb06d741D320a5E2615C6768B4`](https://robinhoodchain.blockscout.com/address/0x181227e1b5ef3ACb06d741D320a5E2615C6768B4)
+- **Compute Escrow Contract (Robinhood Chain 4663):** [`0x7c8bBC0231e61c271C3dE65e61a8A0f3cF6eBff3`](https://robinhoodchain.blockscout.com/address/0x7c8bBC0231e61c271C3dE65e61a8A0f3cF6eBff3)
 - **X (Twitter):** [@LatensCompute](https://x.com/LatensCompute)
 
 ## Architecture Overview
